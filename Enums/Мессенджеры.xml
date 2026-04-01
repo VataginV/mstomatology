@@ -1,0 +1,26 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Enum uuid="711efcdc-4af0-481e-8aa7-4c3184048c68">
+		<InternalInfo>
+			<xr:GeneratedType name="EnumRef.Мессенджеры" category="Ref">
+				<xr:TypeId>2efd117e-3b75-4c1f-9607-6ea42b3a8c8b</xr:TypeId>
+				<xr:ValueId>535f4ed7-937f-4042-81a0-41154427db36</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="EnumManager.Мессенджеры" category="Manager">
+				<xr:TypeId>165b7633-f8e9-47df-b4f7-b9c56e5fde8f</xr:TypeId>
+				<xr:ValueId>60cf6488-b0e7-4974-9a60-a71f56669422</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="EnumList.Мессенджеры" category="List">
+				<xr:TypeId>3cd6f1f6-6b07-4351-9fd1-e349f09e3db4</xr:TypeId>
+				<xr:ValueId>3a7ba823-3305-4544-8910-c330d0dceeb6</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>Мессенджеры</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>433b9032-d02d-4033-9372-075811249e25</ExtendedConfigurationObject>
+		</Properties>
+		<ChildObjects/>
+	</Enum>
+</MetaDataObject>

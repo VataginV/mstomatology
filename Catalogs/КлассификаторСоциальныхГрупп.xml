@@ -1,0 +1,34 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Catalog uuid="34b95b78-dfce-4ab9-ae3f-a260b36de5e7">
+		<InternalInfo>
+			<xr:GeneratedType name="CatalogObject.КлассификаторСоциальныхГрупп" category="Object">
+				<xr:TypeId>727b7de6-1209-488b-b65d-9a73b4d145a7</xr:TypeId>
+				<xr:ValueId>d5773b5e-40cd-4155-bd2e-8e6eb7e9e3c2</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogRef.КлассификаторСоциальныхГрупп" category="Ref">
+				<xr:TypeId>2d54829d-ef99-4b0d-904f-69d22266f92f</xr:TypeId>
+				<xr:ValueId>a5b6fa27-d9ca-4767-8852-fcb390526ae4</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogSelection.КлассификаторСоциальныхГрупп" category="Selection">
+				<xr:TypeId>f53aff53-bd1c-47d5-b416-59830af8ccf4</xr:TypeId>
+				<xr:ValueId>24a48b53-933d-4425-a8c2-810729d510f1</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogList.КлассификаторСоциальныхГрупп" category="List">
+				<xr:TypeId>1a6417fb-8198-43c0-988d-8bcb3954f3c7</xr:TypeId>
+				<xr:ValueId>1ab35bfd-4e77-4115-9d79-989866058d55</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogManager.КлассификаторСоциальныхГрупп" category="Manager">
+				<xr:TypeId>670dc70a-91ac-41e7-822d-a2849ff2d50f</xr:TypeId>
+				<xr:ValueId>43196efb-e0c2-45ff-a490-50c68b72ba1d</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>КлассификаторСоциальныхГрупп</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>22cd97c7-01c3-47fc-afed-c4a13a0bea9e</ExtendedConfigurationObject>
+		</Properties>
+		<ChildObjects/>
+	</Catalog>
+</MetaDataObject>

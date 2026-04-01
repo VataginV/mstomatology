@@ -1,0 +1,34 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Catalog uuid="1782cb83-24bd-412d-b401-78e93597db44">
+		<InternalInfo>
+			<xr:GeneratedType name="CatalogObject.РекламныеИсточники" category="Object">
+				<xr:TypeId>db3c75ee-047b-4009-986c-c5d3c0d42943</xr:TypeId>
+				<xr:ValueId>535031d0-1cda-4589-960c-8458e56922bf</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogRef.РекламныеИсточники" category="Ref">
+				<xr:TypeId>a5417720-3b08-40db-b0f7-2e6988da5af8</xr:TypeId>
+				<xr:ValueId>4d0644fa-bd4c-434f-9e15-f065bc84ae5d</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogSelection.РекламныеИсточники" category="Selection">
+				<xr:TypeId>592f09c8-ccf9-427e-b6c2-aeab79b5dc83</xr:TypeId>
+				<xr:ValueId>238b0b44-3281-4442-9ce4-b353859fdb7e</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogList.РекламныеИсточники" category="List">
+				<xr:TypeId>7529ff64-1878-41dc-9b11-0a2e770cdee1</xr:TypeId>
+				<xr:ValueId>d39a3881-0d94-4d7a-8c2f-02837757b330</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogManager.РекламныеИсточники" category="Manager">
+				<xr:TypeId>7133649b-bfc7-45a2-aac4-869a81b3967b</xr:TypeId>
+				<xr:ValueId>bbaecf79-7180-44cc-be29-224bd069aad1</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>РекламныеИсточники</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>c5ec0d22-29a6-4f15-89f7-c024d6475125</ExtendedConfigurationObject>
+		</Properties>
+		<ChildObjects/>
+	</Catalog>
+</MetaDataObject>

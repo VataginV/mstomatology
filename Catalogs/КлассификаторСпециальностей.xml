@@ -1,0 +1,34 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Catalog uuid="d2723391-37d5-42af-8dff-5b40c59a5f2f">
+		<InternalInfo>
+			<xr:GeneratedType name="CatalogObject.КлассификаторСпециальностей" category="Object">
+				<xr:TypeId>1dc0d370-3b98-46fd-b0c3-f3605076ff9b</xr:TypeId>
+				<xr:ValueId>c8b13971-2d05-479c-bea6-9432db3f4a71</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogRef.КлассификаторСпециальностей" category="Ref">
+				<xr:TypeId>d83633eb-a823-4e6c-962c-b2dff4b4dc90</xr:TypeId>
+				<xr:ValueId>ff8e5c0c-c3fc-40ec-9886-168a7c50ae44</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogSelection.КлассификаторСпециальностей" category="Selection">
+				<xr:TypeId>e0951229-3739-46d5-9c2f-f228c15c3756</xr:TypeId>
+				<xr:ValueId>97b93367-f317-4243-ae2b-0a1015637ee1</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogList.КлассификаторСпециальностей" category="List">
+				<xr:TypeId>9c618f9e-fa05-4777-be03-b888aee1ef25</xr:TypeId>
+				<xr:ValueId>a1710e47-ac19-41d9-a181-261592ed3e3f</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogManager.КлассификаторСпециальностей" category="Manager">
+				<xr:TypeId>466584a8-eeb0-4e0f-bda0-2a7f8a0664b9</xr:TypeId>
+				<xr:ValueId>e577c042-6cc0-4766-b358-4820cc6cd07c</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>КлассификаторСпециальностей</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>20ce9b3c-42e2-4baf-883e-f72bdf5c23d3</ExtendedConfigurationObject>
+		</Properties>
+		<ChildObjects/>
+	</Catalog>
+</MetaDataObject>

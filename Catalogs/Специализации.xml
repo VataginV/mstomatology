@@ -1,0 +1,102 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Catalog uuid="55d0d211-3863-4258-be0e-b6394608c9b9">
+		<InternalInfo>
+			<xr:GeneratedType name="CatalogObject.Специализации" category="Object">
+				<xr:TypeId>a79950f8-d101-4966-9234-331678fbee78</xr:TypeId>
+				<xr:ValueId>6f40e6c4-b5be-4f79-9f66-da67856241e4</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogRef.Специализации" category="Ref">
+				<xr:TypeId>571e663c-b459-4925-89c3-259d1b0c8870</xr:TypeId>
+				<xr:ValueId>c552fc18-aebe-4e25-858d-f8b9a738a34f</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogSelection.Специализации" category="Selection">
+				<xr:TypeId>25630dce-097c-4c8d-8a4e-1ed65c526aa1</xr:TypeId>
+				<xr:ValueId>4876e551-4006-4de1-a2e9-1ecd2c9222af</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogList.Специализации" category="List">
+				<xr:TypeId>aff72967-0a4e-4247-949d-a27e6bbcaa1a</xr:TypeId>
+				<xr:ValueId>a3300563-3820-4cbf-8c8f-34d41219bf49</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogManager.Специализации" category="Manager">
+				<xr:TypeId>e73ab68a-c188-4870-96d6-d57d9ef1a05e</xr:TypeId>
+				<xr:ValueId>da151d91-f22b-40a0-ac0b-46bc2f532c45</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:PropertyState>
+				<xr:Property>ObjectModule</xr:Property>
+				<xr:State>Extended</xr:State>
+			</xr:PropertyState>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>Специализации</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>90f3d990-3c2a-4588-9154-b74ff30635c4</ExtendedConfigurationObject>
+			<Hierarchical>true</Hierarchical>
+			<HierarchyType>HierarchyFoldersAndItems</HierarchyType>
+			<CodeLength>9</CodeLength>
+			<DescriptionLength>50</DescriptionLength>
+			<CodeType>String</CodeType>
+			<CodeAllowedLength>Variable</CodeAllowedLength>
+		</Properties>
+		<ChildObjects>
+			<Attribute uuid="1b6f11b3-4f13-422c-9e54-fadef7129bb3">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>СтоматологическиеУслуги</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>6413e744-376a-493c-a50e-18f08cde9d82</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>xs:boolean</v8:Type>
+					</Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="0454706e-c1b0-4bd3-8a1c-7254fd3164bf">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>СпециализацияПоКлассификаторуИЭМК</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>c968f704-9f95-4344-9e28-45522e8990fa</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>cfg:CatalogRef.КлассификаторСпециальностей</v8:Type>
+					</Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="6b0f6941-dbbd-4c6a-9cab-6236a1b50c3d">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>КодСинхронизации</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>34de5b2f-b537-4428-a04a-b812d6236598</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>100</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="cd902b6c-66d4-4761-8849-4e179141b5da">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>КодПоОМС</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>a535cb5f-4627-43b1-857b-82538b585346</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>xs:decimal</v8:Type>
+						<v8:NumberQualifiers>
+							<v8:Digits>9</v8:Digits>
+							<v8:FractionDigits>0</v8:FractionDigits>
+							<v8:AllowedSign>Any</v8:AllowedSign>
+						</v8:NumberQualifiers>
+					</Type>
+				</Properties>
+			</Attribute>
+		</ChildObjects>
+	</Catalog>
+</MetaDataObject>

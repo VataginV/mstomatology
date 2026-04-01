@@ -1,0 +1,63 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Enum uuid="2979c34a-af1a-45db-9cc9-70476bb8cf5e">
+		<InternalInfo>
+			<xr:GeneratedType name="EnumRef.СтатусыСобытия" category="Ref">
+				<xr:TypeId>bc0809ee-fefb-4b34-8308-6f2787e4af19</xr:TypeId>
+				<xr:ValueId>cac54c73-974b-4068-8999-f30ea61cc50e</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="EnumManager.СтатусыСобытия" category="Manager">
+				<xr:TypeId>808eda1f-f5e0-47ad-8775-14beade52464</xr:TypeId>
+				<xr:ValueId>6b8602f6-6ca8-4788-9007-0e4d75ee5870</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="EnumList.СтатусыСобытия" category="List">
+				<xr:TypeId>e960a905-f617-42ff-9fa0-ad8b0d65ad4a</xr:TypeId>
+				<xr:ValueId>82085a52-316d-413a-86a3-e5feb1184178</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>СтатусыСобытия</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>2c0faacf-d41f-4556-8f30-06021c938b1e</ExtendedConfigurationObject>
+		</Properties>
+		<ChildObjects>
+			<EnumValue uuid="1184b3d9-0de3-4f83-b7b6-42f90c119aa7">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ПациентОжидает</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>35549f68-6992-40e1-857e-750890b555a1</ExtendedConfigurationObject>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="7763b201-6f8a-4c6a-8e3c-f2ad4bebfdde">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ПриемОтменен</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>26d5b9e6-5b14-49c4-b099-4acd1eb8136a</ExtendedConfigurationObject>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="755168d0-dbab-4590-b77f-3302a6d5606b">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Подтверждена</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>3460365a-f39d-4131-83ad-3669179477b4</ExtendedConfigurationObject>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="053d4c41-970e-460c-94ba-f607ea783b06">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>НеПодтверждена</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>794e4c89-d592-46f5-b3b4-663dd5ca9179</ExtendedConfigurationObject>
+				</Properties>
+			</EnumValue>
+		</ChildObjects>
+	</Enum>
+</MetaDataObject>

@@ -1,0 +1,37 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Document uuid="dfcb59b0-6e12-48f5-8a13-a83c3f5bdb39">
+		<InternalInfo>
+			<xr:GeneratedType name="DocumentObject.ПланЛечения" category="Object">
+				<xr:TypeId>cf371671-8658-4403-92ef-41bebbf9165e</xr:TypeId>
+				<xr:ValueId>d9dcb502-a328-49b6-95d3-60eb24bf632c</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentRef.ПланЛечения" category="Ref">
+				<xr:TypeId>142c88ca-21cb-47ab-b6d9-885f135a9f74</xr:TypeId>
+				<xr:ValueId>5a77e5d6-3c40-4829-a5b3-6af2927013ea</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentSelection.ПланЛечения" category="Selection">
+				<xr:TypeId>664ad2a4-7524-4bb4-aea7-1388a69f2cf7</xr:TypeId>
+				<xr:ValueId>d73a2b75-2818-4733-a3f8-4e93a8649bc2</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentList.ПланЛечения" category="List">
+				<xr:TypeId>5deadb8f-b6ed-4fc2-b282-03aaca6845c8</xr:TypeId>
+				<xr:ValueId>1930b00e-4bf0-4e5f-952d-5f01a4094168</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentManager.ПланЛечения" category="Manager">
+				<xr:TypeId>661e405c-fa5e-456a-a198-8bfc1da275bb</xr:TypeId>
+				<xr:ValueId>888aaef4-005e-479f-90b4-48611ff768d0</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>ПланЛечения</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>696e31d9-574a-434d-865f-d60a5d36041a</ExtendedConfigurationObject>
+			<RegisterRecords/>
+		</Properties>
+		<ChildObjects>
+			<Form>ФормаВыбора</Form>
+		</ChildObjects>
+	</Document>
+</MetaDataObject>

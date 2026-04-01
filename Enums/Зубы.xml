@@ -1,0 +1,522 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Enum uuid="605488f6-569a-4919-9fc2-28143d45c1cc">
+		<InternalInfo>
+			<xr:GeneratedType name="EnumRef.Зубы" category="Ref">
+				<xr:TypeId>97fa0bb2-6d49-46ca-880d-9831f0c25926</xr:TypeId>
+				<xr:ValueId>ff3e7dea-ed24-4379-b69d-3846ffe101cb</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="EnumManager.Зубы" category="Manager">
+				<xr:TypeId>5c4570ea-1c6c-48d3-80b8-1dde1165e48c</xr:TypeId>
+				<xr:ValueId>18117d46-e048-4dd0-9045-16d4f30abd9b</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="EnumList.Зубы" category="List">
+				<xr:TypeId>cafbd47d-6b8a-45fe-8eb1-92fc9800f800</xr:TypeId>
+				<xr:ValueId>5a38e334-d6ab-44c6-85c1-21960f706e6d</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>Зубы</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>382a493e-2304-40cd-ae7c-68aebad435c6</ExtendedConfigurationObject>
+		</Properties>
+		<ChildObjects>
+			<EnumValue uuid="e2934113-2f2e-4f13-a412-f81f597078a2">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>НижняяЧелюсть</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>7f18f35b-887f-4a84-9b4e-b9a6c8030d35</ExtendedConfigurationObject>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="8baedb43-b69d-411e-a8fa-0388f682e555">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ВерхняяЧелюсть</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>130a968e-8d38-4979-8814-c250d91107f4</ExtendedConfigurationObject>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="56a53d00-8076-4801-a4ba-c56a760c6bff">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Зуб75</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>f6d0acc7-d763-46f3-ab9d-2003f2db6759</ExtendedConfigurationObject>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="2eee89ea-c1cb-4f1a-b410-5629150dceda">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Зуб74</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>200bf8c2-86fa-422b-9dab-d498222b5387</ExtendedConfigurationObject>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="e94646a1-f393-4e7f-8462-d40a5dce1de4">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Зуб73</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>5de88184-f782-465c-9aa4-c72c58375312</ExtendedConfigurationObject>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="b72ab730-5027-4901-b311-e0fa3aa85dda">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Зуб72</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>07b5ccb4-b37b-4f49-a12b-b3ac5bd882fe</ExtendedConfigurationObject>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="396078c2-3f64-41c6-ad89-266e3077ece4">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Зуб71</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>a014260b-ebfa-4454-bb63-5a5b24b7c7b9</ExtendedConfigurationObject>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="6868f7cc-1d0f-4102-964c-bee33c7f4850">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Зуб81</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>fb3766ec-24b3-43c4-a024-3f50128c480c</ExtendedConfigurationObject>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="348c2823-8c09-4344-8815-8dc11e0a3589">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Зуб82</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>8492271e-dc86-429c-97ca-cccc58ab3b8f</ExtendedConfigurationObject>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="1c57b594-b435-452e-a2d6-270531a7b69c">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Зуб83</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>b0c08172-474b-43e9-8845-33fa49b5b0fd</ExtendedConfigurationObject>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="5c8f0c09-ae05-45a2-af63-38258bf40ba5">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Зуб84</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>3ea3fbfc-6c89-4070-8479-0efb56f21973</ExtendedConfigurationObject>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="1657b3e2-81c9-4932-9fcb-0549f9f88a3a">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Зуб85</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>413254fd-998c-4a39-8516-189a64dc6d08</ExtendedConfigurationObject>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="08e461fb-c971-468a-be15-3ac783cc93cd">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Зуб65</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>7c30af65-885e-4e6f-9842-fe4bd97a8ee0</ExtendedConfigurationObject>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="0f7b0852-bdd2-4a8f-b3fa-12240699c40f">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Зуб64</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>551ed427-d8fe-4618-8bca-280dfc17041e</ExtendedConfigurationObject>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="cc3b35fe-4183-436c-a286-efd9b258fad1">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Зуб63</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>28c0490c-ddb2-4127-aff2-1c7dedee7c88</ExtendedConfigurationObject>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="ab00a7cf-42d0-4592-916f-8db4db11fd4e">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Зуб62</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>aa393f43-0e23-40a0-b192-7b02f69f3c5f</ExtendedConfigurationObject>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="46526259-e937-494f-8a3b-9ef92db688ca">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Зуб61</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>1414e287-c21e-4f64-ab58-a56697a90182</ExtendedConfigurationObject>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="aa27f505-4b87-4710-a931-399f85783b26">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Зуб51</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>e0dde77e-f3b2-4bfd-9c10-ede1a56a10cc</ExtendedConfigurationObject>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="0878e7d9-5927-4b6f-ae1f-180310d6a30c">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Зуб52</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>88f059ea-3b44-483e-84b4-1583981234be</ExtendedConfigurationObject>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="bc486d60-958e-406a-9697-c01e1a940691">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Зуб53</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>2972b44f-9a94-43b9-a167-75717fa69a3c</ExtendedConfigurationObject>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="2d16456c-cf5c-436e-8374-c6e323b61799">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Зуб54</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>0c4e6031-2149-4c6b-9946-aa0d4cabf967</ExtendedConfigurationObject>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="e2a15f7a-c537-417e-8fe6-c425b4eeecf1">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Зуб55</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>929c9b3b-617d-4422-a95c-a95e95a03a8c</ExtendedConfigurationObject>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="36909a45-f3c0-4919-8272-6988bbae8a96">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Зуб38</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>8c13e13a-5719-4f18-a2ee-1abb2fd559c2</ExtendedConfigurationObject>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="8005c6ea-0f81-495a-aeed-afbed15240a9">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Зуб37</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>aa2ffe4c-0726-4685-9c59-c088fa618933</ExtendedConfigurationObject>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="c7165c68-9d1c-40d3-8e12-8f94a24483ff">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Зуб36</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>7402ccb9-fd64-4f85-9e00-245107100a51</ExtendedConfigurationObject>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="812397ec-2195-4c11-ad5d-f7dee71a2c9a">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Зуб35</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>856d4624-9c4c-4705-a9e1-a258f03acc62</ExtendedConfigurationObject>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="a16c89b7-01d6-4431-a0ff-c3d54895ccf7">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Зуб34</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>2a55ad9d-f171-4d1b-8ed8-2a819b64322a</ExtendedConfigurationObject>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="3e1ba76c-5f64-403c-a238-89f2cfaeda78">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Зуб33</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>a4bb9916-37b2-4657-a2d0-ab4d106dba0b</ExtendedConfigurationObject>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="80c918af-67c7-4f02-ab6e-3de196bce366">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Зуб32</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>e71c3593-ace5-4662-b183-e4770dc442c8</ExtendedConfigurationObject>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="f621792d-7592-4f07-ab39-7bc5bb79e3a0">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Зуб31</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>7c987d38-1ea5-4809-933c-57897b3c3db7</ExtendedConfigurationObject>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="6815d7ed-456b-4d3d-b8b8-9bbc9e584fdb">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Зуб41</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>5ae9b54f-d336-4a6f-9144-c2e7bf277f27</ExtendedConfigurationObject>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="9598bf09-4b5a-4bed-b1dc-f8f04e84bf27">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Зуб42</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>d45c82a1-6c84-4eed-a1cc-adcca162a9e9</ExtendedConfigurationObject>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="c201b099-40b6-4e0d-b618-40526264e321">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Зуб44</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>a2b690fd-ac48-4709-9ba6-9af7c4232e9f</ExtendedConfigurationObject>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="d614657b-d049-4137-8411-fd5a8f4fc870">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Зуб43</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>deb0a82a-6175-4ebc-a86e-af42217d5915</ExtendedConfigurationObject>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="162749e4-3934-486b-b9cd-5e2a1db3793b">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Зуб45</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>8022745a-758d-47f9-83d1-c71b162e1d6b</ExtendedConfigurationObject>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="3a3f0c42-7fae-458d-8f44-6e4377517c96">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Зуб46</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>e7d7eae4-02bd-4820-a4df-43c27dd465e6</ExtendedConfigurationObject>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="db05b440-7cde-4179-b21b-041cfda99d17">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Зуб47</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>74e6021e-001d-4b90-b80f-67191e7f5b32</ExtendedConfigurationObject>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="b1d31d26-10f8-421a-b8a3-bfd4f61d119b">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Зуб48</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>504845a1-82bb-4207-9d27-c1dc3ce746e8</ExtendedConfigurationObject>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="bed4a7b5-d304-482f-9e07-932581e71c7b">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Зуб28</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>cf4e0dc7-7c96-4c18-96f4-5fbb6745e102</ExtendedConfigurationObject>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="cc760bac-47a1-4348-b0e9-42f9917f174c">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Зуб27</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>28c08305-bee5-40ac-8b87-c59e4179ed51</ExtendedConfigurationObject>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="fa9dd9d8-fa4d-4a1e-bca3-583f8acd92f0">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Зуб26</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>6029505e-9497-403f-af27-906a36c77e6f</ExtendedConfigurationObject>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="984df86b-2dd4-4659-9d7b-093968ef72f4">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Зуб25</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>25097433-478e-40dc-bcc0-b33405573148</ExtendedConfigurationObject>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="8c451eb8-fe03-446f-8588-bef4e5df9c0e">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Зуб24</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>40c3bacf-38e1-48bc-8c3d-bc67360bf6c4</ExtendedConfigurationObject>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="e832b738-6c66-47d1-9f75-2abae2c8d08b">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Зуб23</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>76f433b3-88ea-4fe7-8312-533efb42f97f</ExtendedConfigurationObject>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="40352fc4-e262-406e-8af1-dda691720e65">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Зуб22</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>3cdb9db4-fa9d-40b4-b7bd-02cedc89f7f7</ExtendedConfigurationObject>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="86300723-fc4b-4ae8-a148-4c65593144c0">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Зуб21</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>02e30910-7497-4d4e-96e0-200f30e4ea35</ExtendedConfigurationObject>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="0d15acfc-fb97-4e52-b987-8a82f3e73a84">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Зуб11</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>2f485e8d-2251-452c-a924-7548a4c79ab3</ExtendedConfigurationObject>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="c74b66e9-2c3d-42c1-8989-6647aef9a169">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Зуб12</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>b30c79e5-80f5-48cb-ae58-89acee53f7d9</ExtendedConfigurationObject>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="bf66eec2-7e11-4c70-85f2-03bbc8e32c33">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Зуб13</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>68754376-7ee8-48e4-a76c-cc5a09e557c0</ExtendedConfigurationObject>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="572b22a1-51df-45dd-8bbf-d27f88dce4d5">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Зуб14</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>662d6fbc-6665-45fa-8e24-b483aae3c0fb</ExtendedConfigurationObject>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="25fc1b03-8142-4d37-8377-a22cf2d70207">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Зуб15</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>c159314c-dbc3-40e2-bcc4-11cb984caaaf</ExtendedConfigurationObject>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="007db90c-7ea5-4d27-8332-13a17d8b0144">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Зуб16</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>787c4a2d-4115-4043-90c2-df0cc858be4e</ExtendedConfigurationObject>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="432efe9b-2252-4d0e-aa7b-95b29da141fe">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Зуб17</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>72bdf9ac-5963-451e-96f1-735bdcb3d9dd</ExtendedConfigurationObject>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="813d0412-2f38-42a4-8b3a-c0b1188f77bf">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Зуб18</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>05bab5ec-fb42-478a-b71d-4dae959c9c4b</ExtendedConfigurationObject>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="0e6735be-3e61-49c0-9733-25d93816887a">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ВсяПолость</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>37b53231-1332-4300-9589-0cf0b0933f18</ExtendedConfigurationObject>
+				</Properties>
+			</EnumValue>
+		</ChildObjects>
+	</Enum>
+</MetaDataObject>
